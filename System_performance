@@ -1,0 +1,64 @@
+Monitor system performance using commands like free, df, du, top, and demonstrate basic networking using ping, 
+ip, and traceroute:
+
+
+1. System Performance Monitoring in Linux
+	Linux provides commands to monitor memory, disk usage, and running processes.
+
+Command			Purpose
+free -h			Display RAM and swap memory usage
+df -h			Display disk space usage
+du -sh foldername	Display folder size
+top			Monitor running processes and CPU/memory usage
+
+Examples:
+free -h
+df -h
+du -sh /home
+top
+
+
+2. Basic Networking in Linux
+	Linux provides networking commands to check connectivity and network configuration.
+
+A. ping
+Checks connectivity between two systems.
+ping google.com
+
+B. ip
+	Displays and manages network interfaces and IP addresses.
+
+ip addr
+Displays IP addresses.
+
+ip route
+Displays routing information.
+
+C. traceroute
+	Displays the network path taken by packets to reach a destination.
+traceroute google.com
+
+
+Install if unavailable:
+sudo apt install traceroute
+
+
+3. Summary
+Command		Purpose
+free		Monitor memory
+df		Monitor disk space
+du		Check directory size
+top		Monitor processes
+ping		Test network connectivity
+ip		Display network configuration
+traceroute	Trace network route
+
+
+4. Practical Exercises
+i. Check RAM usage using free -h.
+ii. Check disk space using df -h.
+iii. Find the size of /home using du.
+iv. Monitor running processes using top.
+v. Test internet connectivity using ping.
+vi. Display your IP address using ip addr.
+vii. Trace the route to Google using traceroute.
