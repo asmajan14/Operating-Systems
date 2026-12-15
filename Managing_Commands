@@ -1,0 +1,43 @@
+Perform user and group management in Linux using commands such as useradd, passwd, groupadd, and sudo:
+
+
+1. User Management
+Command	Purpose	Example
+useradd	Create a user	sudo useradd -m ali
+passwd	Set password	sudo passwd ali
+usermod	Modify a user	sudo usermod -l ahmad ali
+userdel	Delete a user	sudo userdel ali
+
+
+2. Group Management
+Command	Purpose	Example
+groupadd	Create a group	sudo groupadd students
+groupdel	Delete a group	sudo groupdel students
+groupmod	Modify a group	sudo groupmod -n CSE students
+groups	Display user groups	groups ali
+
+
+3. Sudo Command
+sudo allows an authorized user to execute commands with administrative privileges.
+
+Example:
+sudo useradd -m ali
+
+
+4. Practical Example
+Create two users and add them to a group:
+sudo groupadd CSE
+sudo useradd -m ali
+sudo useradd -m ahmad
+sudo passwd ali
+sudo passwd ahmad
+sudo usermod -aG CSE ali
+sudo usermod -aG CSE ahmad
+groups ali
+groups ahmad
+
+
+5. Important Files
+- /etc/passwd – Stores user account information.
+- /etc/group – Stores group information.
+- /etc/shadow – Stores encrypted password information.
